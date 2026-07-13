@@ -1,5 +1,5 @@
 # ARC-AGI-3 Kaggle Archive Dataset
-
+CREDITS GOES TO tufa labs
 This repository contains the `archive/` dataset bundle used by a Kaggle notebook to run and score an ARC-AGI-3 solver.
 
 The bundle is intended to be attached to a Kaggle notebook as an input dataset. It includes the source code, framework files, run metadata, and benchmark artifacts needed by the notebook to execute the solver against ARC-AGI-3 tasks and produce scores.
